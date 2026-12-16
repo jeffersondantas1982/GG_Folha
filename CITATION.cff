@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Se você utilizar ou adaptar o GG (Gestão de Gente) em sua unidade de saúde ou pesquisa acadêmica, por favor cite este software conforme abaixo."
+title: "GG — Gestão de Gente (GG_Folha): Sistema Aberto de Gestão de Pessoas e Folhas de Ponto para Recursos Humanos de Unidades de Saúde (SUS)"
+type: software
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/jeffersondantas1982/GG_Folha"
+url: "https://github.com/jeffersondantas1982/GG_Folha"
+abstract: >-
+  Sistema web de código aberto para gestão de recursos humanos, controle de frequência,
+  emissão automatizada de folhas de ponto em formato A4 por unidade e competência mensal,
+  acompanhamento de colaboradores ativos e inativos, férias, aniversariantes e exportação
+  de backups em planilhas Excel a partir de banco MySQL. Desenvolvido em Node.js, Express,
+  MySQL, EJS e Tailwind CSS para operação 100% em rede local, encontra-se implantado em
+  produção no setor de Recursos Humanos do Hospital Presidente Vargas (São Luís-MA) e é
+  disponibilizado sob licença MIT para adoção gratuita por outros hospitais e unidades do
+  Sistema Único de Saúde (SUS).
+keywords:
+  - "Sistema Único de Saúde (SUS)"
+  - "recursos humanos em saúde"
+  - "gestão de pessoas"
+  - "folha de ponto"
+  - "Hospital Presidente Vargas"
+  - "software livre"
+  - "Node.js"
+  - "MySQL"
+  - "gestão hospitalar"
+authors:
+  - family-names: "Dantas"
+    given-names: "Jefferson Carvalho"
+    orcid: "https://orcid.org/0000-0002-1446-3896"
+    affiliation: "Hospital Presidente Vargas (Recursos Humanos e Departamento de Informática)"

@@ -1,13 +1,27 @@
 {
-  "name": "folha_iadvh",
+  "name": "gg-folha",
   "version": "1.0.0",
-  "description": "",
+  "description": "GG - Gestão de Gente: sistema web aberto de gestão de pessoas, frequência, folhas de ponto, férias e aniversariantes para departamentos de RH de hospitais e unidades do SUS.",
   "main": "server.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeffersondantas1982/GG_Folha.git"
+  },
   "scripts": {
     "start": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "sus",
+    "recursos-humanos",
+    "gestao-de-pessoas",
+    "folha-de-ponto",
+    "hospital",
+    "saude-publica",
+    "nodejs",
+    "mysql",
+    "ejs"
+  ],
   "author": "Jefferson Carvalho Dantas",
   "license": "MIT",
   "type": "commonjs",

@@ -1,0 +1,27 @@
+{
+  "title": "GG — Gestão de Gente (GG_Folha): Sistema Aberto de Gestão de Pessoas e Folhas de Ponto para Recursos Humanos de Unidades de Saúde (SUS)",
+  "upload_type": "software",
+  "description": "<p>O <strong>GG — Gestão de Gente (GG_Folha v1.0.0)</strong> é um sistema web de código aberto voltado ao apoio operacional de setores de Recursos Humanos (RH) em hospitais, ambulatórios e unidades do Sistema Único de Saúde (SUS).</p><p>Desenvolvido em Node.js, Express, MySQL, EJS e Tailwind CSS para execução 100% em rede local sem custos de licenciamento ou nuvem, reúne cadastro completo de profissionais (ativos e inativos), geração e impressão em A4 de folhas de ponto filtradas por unidade e mês/ano, relatórios de férias e aniversariantes, personalização institucional (logotipo, cargos, unidades e vínculos), controle de usuários e backup instantâneo em Excel (.xlsx).</p><p><em>Implantado em produção no setor de Recursos Humanos do Hospital Presidente Vargas (São Luís-MA) e disponibilizado sob licença MIT para replicação gratuita em outras unidades do SUS.</em></p>",
+  "creators": [
+    {
+      "name": "Dantas, Jefferson Carvalho",
+      "affiliation": "Hospital Presidente Vargas (Recursos Humanos e Departamento de Informática)",
+      "orcid": "0000-0002-1446-3896"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "language": "por",
+  "version": "1.0.0",
+  "keywords": [
+    "Sistema Único de Saúde (SUS)",
+    "Recursos Humanos em Saúde",
+    "Gestão de Pessoas",
+    "Folha de Ponto",
+    "Gestão Hospitalar",
+    "Hospital Presidente Vargas",
+    "Software Livre",
+    "Node.js",
+    "MySQL"
+  ]
+}
