@@ -3,6 +3,7 @@ message: "Se você utilizar ou adaptar o GG (Gestão de Gente) em sua unidade de
 title: "GG — Gestão de Gente (GG_Folha): Sistema Aberto de Gestão de Pessoas e Folhas de Ponto para Recursos Humanos de Unidades de Saúde (SUS)"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25303569"
 date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/jeffersondantas1982/GG_Folha"

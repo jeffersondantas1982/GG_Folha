@@ -6,9 +6,7 @@
 ![Foco SUS](https://img.shields.io/badge/Foco-RH%20de%20Unidades%20do%20SUS-009739.svg)
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-green.svg)
 ![MySQL](https://img.shields.io/badge/Database-MySQL-blue.svg)
-<!-- Após vincular a release v1.0.0 ao Zenodo, substitua XXXXXXX pelo número do seu DOI e descomente a linha abaixo:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25303569.svg)](https://doi.org/10.5281/zenodo.25303569)
 
 O **GG — Gestão de Gente (`GG_Folha`)** é um sistema web **gratuito e de código aberto** para gestão de pessoas, controle de frequência e emissão automatizada de folhas de ponto, implantado em produção no setor de **Recursos Humanos do Hospital Presidente Vargas (São Luís-MA)** e disponibilizado sob licença **MIT** para adoção livre por outros hospitais, ambulatórios, policlínicas e unidades do **Sistema Único de Saúde (SUS)**.
 
@@ -114,7 +112,7 @@ O sistema utiliza banco de dados **MySQL** (`folha_pv`, esquema em [`util/schema
 Se você utilizar ou adaptar o **GG — Gestão de Gente (`GG_Folha`)** em sua unidade de saúde ou trabalho acadêmico, utilize a referência abaixo (também disponível no botão **"Cite this repository"** do GitHub via [`CITATION.cff`](CITATION.cff)):
 
 ### Padrão ABNT (NBR 6023:2018)
-> DANTAS, Jefferson Carvalho. **GG — Gestão de Gente (`GG_Folha`)**: Sistema Aberto de Gestão de Pessoas e Folhas de Ponto para Recursos Humanos de Unidades de Saúde (SUS). Versão 1.0.0. São Luís: Hospital Presidente Vargas; Zenodo, 2026. Software. Disponível em: https://github.com/jeffersondantas1982/GG_Folha. DOI: `https://doi.org/10.5281/zenodo.XXXXXXX` *(substituir após emissão do DOI no Zenodo)*.
+> DANTAS, Jefferson Carvalho. **GG — Gestão de Gente (`GG_Folha`)**: Sistema Aberto de Gestão de Pessoas e Folhas de Ponto para Recursos Humanos de Unidades de Saúde (SUS). Versão 1.0.0. São Luís: Hospital Presidente Vargas; Zenodo, 2026. Software. DOI: https://doi.org/10.5281/zenodo.25303569. Disponível em: https://github.com/jeffersondantas1982/GG_Folha.
 
 ### BibTeX
 ```bibtex
@@ -125,7 +123,7 @@ Se você utilizar ou adaptar o **GG — Gestão de Gente (`GG_Folha`)** em sua u
   year         = {2026},
   publisher    = {Zenodo},
   url          = {https://github.com/jeffersondantas1982/GG_Folha},
-  doi          = {10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.25303569}
 }
 ```
 
